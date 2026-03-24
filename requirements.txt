@@ -1,0 +1,5 @@
+google-cloud-bigquery>=3.20
+pyreadstat>=1.2
+pandas>=2.0
+requests>=2.31
+db-dtypes>=1.2
